@@ -1,0 +1,15 @@
+﻿@using System.Globalization
+@model Customer
+@{
+    ViewData["Title"] = "View";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>@Model.Name</h1>
+<ul>
+    <li>Membership Type: @Model.MembershipType.Name</li>
+    @if (Model.DateOfBirth.HasValue)
+    {
+        <li>Date of birth: @Model.DateOfBirth?.ToString("dd-MM-yyyy")</li>
+    }
+</ul>
